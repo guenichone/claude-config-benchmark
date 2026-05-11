@@ -1,0 +1,25 @@
+# Benchmark artifacts
+.benchmarks/
+results/
+*.metrics.json
+*.run.json
+*.judge.json
+*.diff.txt
+.claude-inventory-timestamp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Node
+node_modules/
+
+# Logs
+*.log

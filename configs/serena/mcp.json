@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "serena": {
+      "type": "stdio",
+      "command": "/Users/eguenichon/.local/bin/serena",
+      "args": ["start-mcp-server", "--context", "claude-code", "--project", "__WORKTREE_PATH__"],
+      "env": {}
+    },
+    "context7": {
+      "type": "stdio",
+      "command": "context7-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}
